@@ -3,7 +3,7 @@
 **Run Date:** 2026-12-12  
 **Command:** `python -m pytest -v`  
 **Environment:** Python 3.11.9, pytest 8.0.0, Streamlit 1.68.0, Windows 11  
-**Result:** **45 passed, 0 failed** in 5.74s
+**Result:** **45 passed, 0 failed** in 5.90s
 
 ---
 
@@ -80,5 +80,5 @@ tests/test_validation.py::test_quantity_and_threshold_whole_number_bounds[abc-5-
 tests/test_validation.py::test_quantity_and_threshold_whole_number_bounds[None-5-False] PASSED [ 97%]
 tests/test_validation.py::test_missing_event_id_and_product_name_and_bad_simulate_failure PASSED [100%]
 
-============================= 45 passed in 5.74s ==============================
+============================= 45 passed in 5.90s ==============================
 ```

@@ -1,7 +1,7 @@
 # Submission Summary — AUTO-054
 
 **Author:** Purvik N Gowda  
-**GitHub Repository:** *Pending push (to be updated after repo creation)*  
+**GitHub Repository:** [https://github.com/purvik-n/auto054-inventory-replenishment-workflow](https://github.com/purvik-n/auto054-inventory-replenishment-workflow)  
 **Live Prototype Link (Streamlit Community Cloud):** *Pending deployment (to be updated after deploy)*  
 **Presentation Deck:** `AUTO-054_Inventory_Replenishment_Presentation.pptx`
 

@@ -3,7 +3,7 @@
 **Author:** Purvik N Gowda  
 **Scenario:** Paper & Nib Stationery Co. (Fictional stationery retailer — synthetic data only)  
 **Live App:** *Pending Streamlit Community Cloud deployment (will be added upon deploy)*  
-**Repository:** *Pending GitHub repository URL (will be added upon push)*
+**Repository:** [https://github.com/purvik-n/auto054-inventory-replenishment-workflow](https://github.com/purvik-n/auto054-inventory-replenishment-workflow)
 
 An automated, deterministic inventory replenishment draft workflow built with **Python, Streamlit, SQLite, and pytest**. It ingests mock JSON or CSV stock events, validates inputs strictly, detects low-stock items (including boundary `quantity == threshold`), generates template-based replenishment drafts for human approval, prevents duplicate/conflicting event processing across restarts, rolls back simulated failures atomically for safe retries, and logs all events without ever sending real purchases or external messages.
 
