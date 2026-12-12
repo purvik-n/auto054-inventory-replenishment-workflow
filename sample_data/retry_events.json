@@ -1,0 +1,18 @@
+[
+  {
+    "event_id": "EVT-1008",
+    "sku": "STN-0007",
+    "product_name": "Brass Paper Clips (Box 100)",
+    "quantity": 3,
+    "threshold": 12,
+    "simulate_failure": false
+  },
+  {
+    "event_id": "EVT-2006",
+    "sku": "STN-0106",
+    "product_name": "Craft Glue Stick 40g",
+    "quantity": 3,
+    "threshold": 9,
+    "simulate_failure": false
+  }
+]

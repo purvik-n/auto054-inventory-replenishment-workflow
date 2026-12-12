@@ -1,0 +1,79 @@
+[
+  {
+    "event_id": "EVT-1001",
+    "sku": "STN-0001",
+    "product_name": "Blue Gel Pen Pack (12)",
+    "quantity": 4,
+    "threshold": 10,
+    "simulate_failure": false
+  },
+  {
+    "event_id": "EVT-1002",
+    "sku": "STN-0002",
+    "product_name": "A4 Ruled Notebook 200p",
+    "quantity": 25,
+    "threshold": 10,
+    "simulate_failure": false
+  },
+  {
+    "event_id": "EVT-1003",
+    "sku": "STN-0003",
+    "product_name": "HB Graphite Pencils (Box 10)",
+    "quantity": 8,
+    "threshold": 8,
+    "simulate_failure": false
+  },
+  {
+    "event_id": "EVT-1004",
+    "sku": "STN-0004",
+    "product_name": "Sticky Notes Cube 3x3",
+    "quantity": 0,
+    "threshold": 6,
+    "simulate_failure": false
+  },
+  {
+    "event_id": "EVT-1005",
+    "sku": "BAD-99",
+    "product_name": "Invalid SKU Highlighter",
+    "quantity": 2,
+    "threshold": 5
+  },
+  {
+    "event_id": "EVT-1006",
+    "sku": "STN-0005",
+    "product_name": "Correction Tape Roller",
+    "quantity": -3,
+    "threshold": 5
+  },
+  {
+    "event_id": "EVT-1007",
+    "sku": "STN-0006",
+    "product_name": "Desk Stapler Standard",
+    "quantity": 3,
+    "threshold": 0
+  },
+  {
+    "event_id": "EVT-1001",
+    "sku": "STN-0001",
+    "product_name": "Blue Gel Pen Pack (12)",
+    "quantity": 4,
+    "threshold": 10,
+    "simulate_failure": false
+  },
+  {
+    "event_id": "EVT-1001",
+    "sku": "STN-0001",
+    "product_name": "Blue Gel Pen Pack (12)",
+    "quantity": 2,
+    "threshold": 10,
+    "simulate_failure": false
+  },
+  {
+    "event_id": "EVT-1008",
+    "sku": "STN-0007",
+    "product_name": "Brass Paper Clips (Box 100)",
+    "quantity": 3,
+    "threshold": 12,
+    "simulate_failure": true
+  }
+]

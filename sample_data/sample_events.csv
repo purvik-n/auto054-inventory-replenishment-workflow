@@ -1,0 +1,10 @@
+event_id,sku,product_name,quantity,threshold,simulate_failure
+EVT-2001,STN-0101,Fountain Pen Ink Bottle 50ml,2,6,false
+EVT-2002,STN-0102,Acrylic Ruler 30cm,18,10,false
+EVT-2003,STN-0103,Permanent Marker Black,5,5,false
+EVT-2004,STN-999,Bad SKU Eraser,1,5,false
+EVT-2005,STN-0104,Spiral Sketchbook A5,2.5,5,false
+,STN-0105,Missing Event ID Scissors,1,4,false
+EVT-2001,STN-0101,Fountain Pen Ink Bottle 50ml,2,6,false
+EVT-2001,STN-0101,Fountain Pen Ink Bottle 50ml,1,6,false
+EVT-2006,STN-0106,Craft Glue Stick 40g,3,9,true
